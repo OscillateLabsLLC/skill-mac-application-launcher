@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.7](https://github.com/OscillateLabsLLC/skill-mac-application-launcher/compare/v1.0.6...v1.0.7) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** require Python 3.11 and bump filelock to 4.x ([17eb598](https://github.com/OscillateLabsLLC/skill-mac-application-launcher/commit/17eb598f3b0c35eb2c8b6726eebd4365bb81a681))
+* **deps:** require Python 3.11 and bump filelock to 4.x (CVE fixes) ([cf6a5b2](https://github.com/OscillateLabsLLC/skill-mac-application-launcher/commit/cf6a5b2eed078f10e36ba75d2543b1cce83d1d61))
+
 ## [1.0.6](https://github.com/OscillateLabsLLC/skill-mac-application-launcher/compare/v1.0.5...v1.0.6) (2026-11-04)
 
 
